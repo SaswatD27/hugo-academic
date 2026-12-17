@@ -34,6 +34,13 @@ experience:
     company_url: https://www.pnnl.gov/
     company_logo: PNNL_Logo
     location: Charlottesville, VA, USA (Remote)
+    date_start: '2025-06-01'
+    date_end: '2025-12-18'  
+  - title: PhD Intern
+    company: Pacific Northwest National Laboratory
+    company_url: https://www.pnnl.gov/
+    company_logo: PNNL_Logo
+    location: Charlottesville, VA, USA (Remote)
     date_start: '2025-07-01'
     date_end: '2025-12-17'  
   - title: Visiting Research Scholar/Collaborator
