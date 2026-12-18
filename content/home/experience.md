@@ -43,13 +43,13 @@ experience:
     location: Charlottesville, VA, USA (Remote)
     date_start: '2025-07-01'
     date_end: '2025-12-17'  
-  - title: Visiting Research Scholar/Collaborator
+  - title: Visiting Research Scholar
     company: EECS, Syracuse University
     company_url: 'https://ecs.syracuse.edu/'
     company_logo: Syracuse_Orange_logo
     location: Syracuse, NY, USA
     date_start: '2022-06-01'
-    date_end: '2023-05-15' 
+    date_end: '2022-08-15' 
     # 2022-08-15'
     # description: Currently working under the supervision of Dr. Ferdinando Fioretto, beginning with an internship in the summer of 2022 (June '22 - August '22) on research related to (but not limited to) differential privacy and fairness in data analysis (including demographic analysis) and AI.
   
